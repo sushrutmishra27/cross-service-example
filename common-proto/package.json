@@ -1,0 +1,14 @@
+{
+  "name": "@common/proto",
+  "version": "1.0.0",
+  "description": "Common type definitions shared across services",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
+
